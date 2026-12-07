@@ -1,136 +1,27 @@
 <!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#241A16">
-  <meta name="description" content="NOIRÉ — une maison gastronomique où la cuisine, le geste et l'art de recevoir composent une expérience singulière.">
-  <title>NOIRÉ — Maison gastronomique</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#F2EEE6">
+<meta name="description" content="NOIRÉ — cuisine de saison, gestes d'auteur et art de recevoir.">
+<title>NOIRÉ — L'art de recevoir</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="announcement">UNE TABLE · UN INSTANT · UNE SIGNATURE</div>
-  <header class="site-header">
-    <a class="brand" href="#accueil" aria-label="NOIRÉ, accueil">NOIRÉ<span>—</span></a>
-    <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
-    <nav class="nav" aria-label="Navigation principale">
-      <a href="#maison">La maison</a>
-      <a href="#carte">La carte</a>
-      <a href="#gestes">Les gestes</a>
-      <a class="nav-cta" href="#reservation">Votre table</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero" id="accueil">
-      <div class="hero-media" aria-hidden="true">
-        <img class="hero-fallback" src="images/noire-salle-poster.jpg" alt="">
-        <video class="noire-hero__video" autoplay muted loop playsinline preload="none" poster="images/noire-salle-poster.jpg" aria-hidden="true">
-          <source data-src="videos/noire-salle-ambiance.mp4" type="video/mp4">
-        </video>
-        <div class="hero-shade"></div>
-      </div>
-      <div class="hero-content">
-        <p class="eyebrow">MAISON GASTRONOMIQUE</p>
-        <h1>Le goût<br>du <em>temps.</em></h1>
-        <p class="hero-copy">Une cuisine de caractère, des gestes précis et une atmosphère pensée pour savourer chaque instant.</p>
-        <div class="hero-actions">
-          <a class="button button-terre" href="#reservation">Réserver une table</a>
-          <a class="text-link" href="#maison">Entrer chez NOIRÉ <span>↗</span></a>
-        </div>
-      </div>
-      <div class="hero-index">NOIRÉ <span>·</span> MAISON DE TABLE</div>
-      <div class="scroll-note">DÉFILER</div>
-    </section>
-
-    <section class="manifesto" id="maison">
-      <div class="manifesto-label">01 / L'ESPRIT DE LA MAISON</div>
-      <div class="manifesto-grid">
-        <h2>Le plaisir<br>des choses<br><em>justes.</em></h2>
-        <div class="manifesto-copy">
-          <p class="lead">Recevoir est un art qui commence bien avant le premier plat.</p>
-          <p>Chez NOIRÉ, l'expérience se compose dans le détail : une lumière douce, une table préparée avec soin et une cuisine qui laisse toute sa place au goût.</p>
-          <a class="under-link" href="#carte">Découvrir notre approche <span>↗</span></a>
-        </div>
-      </div>
-      <figure class="wide-photo">
-        <img src="images/noire-verres-bougie-ambiance.jpg" width="2576" height="1717" alt="Deux verres et une bougie dans une lumière ambrée" loading="lazy" decoding="async">
-        <figcaption>LA BEAUTÉ DES INSTANTS SIMPLES</figcaption>
-      </figure>
-    </section>
-
-    <section class="carte" id="carte">
-      <div class="carte-top">
-        <p class="section-kicker">02 / À TABLE</p>
-        <h2>Une cuisine<br><em>de caractère.</em></h2>
-        <p class="carte-intro">Une sélection de créations guidées par le produit, la saison et l'inspiration du moment.</p>
-      </div>
-      <div class="carte-feature">
-        <figure class="chef-photo">
-          <img src="images/noire-chef-sauce-plat.jpg" width="1717" height="2576" alt="Un chef nappe délicatement un plat de sauce" loading="lazy" decoding="async">
-        </figure>
-        <div class="carte-note">
-          <span class="note-number">01 — LE GESTE</span>
-          <h3>La précision<br>du dernier trait.</h3>
-          <p>La cuisine se révèle aussi dans les gestes discrets : une sauce versée, une texture ajustée, une assiette achevée avec attention.</p>
-          <span class="note-signature">L'ESPRIT NOIRÉ</span>
-        </div>
-      </div>
-      <p class="menu-note">La carte présentée est illustrative. Les plats et descriptions seront adaptés au restaurant réel.</p>
-    </section>
-
-    <section class="salle" id="experience">
-      <div class="salle-copy">
-        <p class="section-kicker">03 / LE LIEU</p>
-        <h2>Une atmosphère<br>qui <em>demeure.</em></h2>
-        <p>Des matières chaleureuses, une lumière enveloppante et le soin apporté à chaque détail de la table.</p>
-      </div>
-      <figure class="salle-photo">
-        <img src="images/noire-salle-table-cuivre.jpg" width="1717" height="2576" alt="Table au plateau cuivré dressée dans une salle élégante" loading="lazy" decoding="async">
-      </figure>
-    </section>
-
-    <section class="gestes" id="gestes">
-      <div class="gestes-heading">
-        <p class="section-kicker">04 / EN CUISINE</p>
-        <h2>Le goût prend<br><em>forme.</em></h2>
-        <p>Un aperçu du travail en cuisine et de l'attention portée à la finition.</p>
-      </div>
-      <div class="gestes-media">
-        <video class="noire-geste__video" muted loop playsinline preload="none" poster="images/noire-geste-poster.jpg" width="720" height="1280">
-          <source data-src="videos/noire-geste-sauce.mp4" type="video/mp4">
-        </video>
-        <div class="video-caption"><span>LE GESTE, EN QUELQUES SECONDES</span><span>14 S</span></div>
-      </div>
-    </section>
-
-    <section class="reservation" id="reservation">
-      <div class="reservation-copy">
-        <p class="section-kicker">05 / VOTRE TABLE</p>
-        <h2>Le moment<br>commence <em>ici.</em></h2>
-        <p>Pour une réservation ou une demande particulière, contactez notre équipe. Nous vous répondrons dans les meilleurs délais.</p>
-      </div>
-      <form class="booking-form" id="booking-form">
-        <label>Votre nom<input name="name" type="text" placeholder="Nom et prénom" required></label>
-        <div class="form-row">
-          <label>Date souhaitée<input name="date" type="date" required></label>
-          <label>Nombre de personnes<select name="guests" required><option value="2">2 personnes</option><option value="1">1 personne</option><option value="3">3 personnes</option><option value="4">4 personnes</option><option value="5+">5 personnes ou plus</option></select></label>
-        </div>
-        <label>Votre demande<textarea name="message" rows="3" placeholder="Heure souhaitée, occasion spéciale..."></textarea></label>
-        <button class="button button-terre" type="submit">Préparer ma demande</button>
-        <small>La demande sera préparée dans WhatsApp pour confirmation.</small>
-      </form>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <a class="brand" href="#accueil">NOIRÉ<span>—</span></a>
-    <p>Le goût du temps, l'art de recevoir.</p>
-    <div class="footer-bottom"><span>© <span id="year"></span> NOIRÉ. Tous droits réservés.</span><span>Un projet DIALLO AI STUDIO</span><a href="#accueil">Retour en haut ↑</a></div>
-  </footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<header class="topbar"><a class="wordmark" href="#home">NOIRÉ<span>®</span></a><nav><a href="#maison">La maison</a><a href="#cuisine">La cuisine</a><a href="#ambiance">L'expérience</a></nav><a class="book-link" href="#reservation">Réserver <b>↗</b></a><button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button></header>
+<main>
+<section class="cover" id="home">
+<img class="cover-img" src="https://images.pexels.com/photos/9143471/pexels-photo-9143471.jpeg?auto=compress&cs=tinysrgb&w=2200" alt="Intérieur élégant d'un restaurant à Marrakech">
+<div class="cover-filter"></div><div class="cover-copy"><p class="overline">UNE MAISON · UNE TABLE · UNE HISTOIRE</p><h1>Le goût<br>de <i>l'exception.</i></h1><a class="light-button" href="#reservation">Découvrir notre table <span>↗</span></a></div><div class="cover-bottom"><span>CUISINE CONTEMPORAINE</span><span>BAMAKO · SUR RÉSERVATION</span></div>
+</section>
+<section class="intro" id="maison"><p class="eyebrow">L'ESPRIT NOIRÉ</p><h2>La beauté d'un instant.<br><i>La mémoire d'une saveur.</i></h2><p class="intro-text">Une cuisine inspirée par les saisons, le respect du produit et le plaisir de recevoir. Chaque détail a sa place. Chaque moment mérite d'être savouré.</p></section>
+<section class="image-story" id="cuisine"><div class="story-image"><img src="https://images.pexels.com/photos/4253319/pexels-photo-4253319.jpeg?auto=compress&cs=tinysrgb&w=1500" alt="Chef en cuisine préparant une assiette" loading="lazy"></div><div class="story-caption"><span>01 — LE GESTE</span><h2>La cuisine<br>en mouvement.</h2><p>La précision du geste, la générosité du produit et l'attention portée à la dernière touche.</p></div></section>
+<section class="full-bleed" id="ambiance"><img src="https://images.pexels.com/photos/2104568/pexels-photo-2104568.jpeg?auto=compress&cs=tinysrgb&w=2200" alt="Verres et bougie dans une lumière chaude" loading="lazy"><div class="full-bleed-label"><span>02 — L'ART DE RECEVOIR</span><h2>Prendre le temps<br>de se retrouver.</h2></div></section>
+<section class="gallery"><div class="gallery-head"><p class="eyebrow">L'UNIVERS DE LA MAISON</p><h2>Une expérience<br><i>à ressentir.</i></h2></div><div class="gallery-grid"><figure class="gallery-tall"><img src="https://images.pexels.com/photos/86843184/pexels-photo-86843184.jpeg?auto=compress&cs=tinysrgb&w=1100" alt="Table élégamment dressée" loading="lazy"><figcaption>LE DÉTAIL, TOUJOURS</figcaption></figure><figure><img src="https://images.pexels.com/photos/9143471/pexels-photo-9143471.jpeg?auto=compress&cs=tinysrgb&w=1100" alt="Salle de restaurant" loading="lazy"><figcaption>UN LIEU À PART</figcaption></figure></div></section>
+<section class="film"><div class="film-heading"><p class="eyebrow">EN IMAGES</p><h2>L'atmosphère<br><i>NOIRÉ.</i></h2><p>Un aperçu de l'expérience à table.</p></div><div class="film-frame"><video class="room-film" controls muted playsinline preload="metadata" poster="https://images.pexels.com/photos/9143471/pexels-photo-9143471.jpeg?auto=compress&cs=tinysrgb&w=1200"><source src="https://videos.pexels.com/video-files/5705978/5705978-hd_1080_1920_30fps.mp4" type="video/mp4"></video><span>FILM 01 · L'ESPACE</span></div><div class="film-frame second-film"><video controls muted playsinline preload="metadata" poster="https://images.pexels.com/photos/4253319/pexels-photo-4253319.jpeg?auto=compress&cs=tinysrgb&w=900"><source src="https://videos.pexels.com/video-files/34615187/34615187-hd_1080_1920_24fps.mp4" type="video/mp4"></video><span>FILM 02 · LE GESTE</span></div></section>
+<section class="reservation" id="reservation"><p class="eyebrow">VOTRE MOMENT NOIRÉ</p><h2>La table vous<br><i>attend.</i></h2><form id="booking-form"><label>Nom<input name="name" placeholder="Votre nom" required></label><label>Date<input name="date" type="date" required></label><label>Convives<select name="guests"><option>2 personnes</option><option>1 personne</option><option>3 personnes</option><option>4 personnes</option><option>5 personnes ou plus</option></select></label><label>Votre message<textarea name="message" rows="2" placeholder="Une précision, une occasion..."></textarea></label><button type="submit">Préparer ma réservation ↗</button><small>La réservation sera confirmée par notre équipe.</small></form></section>
+</main>
+<footer><a class="wordmark" href="#home">NOIRÉ<span>®</span></a><p>L'art de recevoir, simplement.</p><small>© <span id="year"></span> NOIRÉ · Un projet DIALLO AI STUDIO</small></footer>
+<script src="script.js"></script></body></html>
