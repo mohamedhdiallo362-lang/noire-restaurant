@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11100e">
+  <meta name="description" content="NOIRÉ — une expérience gastronomique raffinée. Découvrez notre cuisine, notre univers et réservez votre table.">
+  <title>NOIRÉ — Restaurant Gastronomique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">L'ART DE RECEVOIR · UNE EXPÉRIENCE À PART</div>
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="NOIRÉ, accueil">NOIRÉ<span>.</span></a>
+    <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#histoire">Notre maison</a>
+      <a href="#menu">La carte</a>
+      <a href="#galerie">Galerie</a>
+      <a class="nav-cta" href="#reservation">Réserver</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-media" aria-hidden="true">
+        <img src="images/hero.jpg" alt="" onerror="this.style.display='none'">
+        <div class="hero-shade"></div>
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow">RESTAURANT · CUISINE SIGNATURE</p>
+        <h1>Le goût de<br><em>l'exception.</em></h1>
+        <p class="hero-copy">Une cuisine inspirée, des produits choisis avec soin et un art de recevoir pensé dans les moindres détails.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#reservation">Réserver une table</a>
+          <a class="text-link" href="#histoire">Découvrir NOIRÉ <span>↗</span></a>
+        </div>
+      </div>
+      <div class="hero-index">01 <span>/</span> 04</div>
+      <div class="scroll-note">DÉFILER POUR EXPLORER</div>
+    </section>
+
+    <section class="intro section" id="histoire">
+      <div class="section-kicker">01 — NOTRE PHILOSOPHIE</div>
+      <div class="intro-grid">
+        <h2>La simplicité<br>est un <em>art.</em></h2>
+        <div class="intro-text">
+          <p>Chez NOIRÉ, chaque détail raconte une histoire : la fraîcheur des ingrédients, l'équilibre des saveurs et le plaisir de partager un moment qui mérite de durer.</p>
+          <p>Notre maison célèbre une gastronomie généreuse et contemporaine, dans une atmosphère élégante et chaleureuse.</p>
+          <a class="under-link" href="#menu">Explorer notre univers <span>↗</span></a>
+        </div>
+      </div>
+      <div class="intro-image"><img src="images/interieur.jpg" alt="Ambiance intérieure du restaurant NOIRÉ" loading="lazy"></div>
+    </section>
+
+    <section class="menu-section section" id="menu">
+      <div class="section-kicker">02 — À TABLE</div>
+      <div class="section-heading">
+        <h2>Une carte au fil<br>des <em>inspirations.</em></h2>
+        <p>Une sélection imaginée autour des saisons, des textures et des produits de qualité.</p>
+      </div>
+      <div class="menu-grid">
+        <article class="menu-card"><img src="images/plat-1.jpg" alt="Création culinaire NOIRÉ" loading="lazy"><div><span>LA SIGNATURE</span><h3>Création du chef</h3><p>Une composition délicate, pensée autour du produit.</p></div></article>
+        <article class="menu-card"><img src="images/plat-2.jpg" alt="Plat raffiné NOIRÉ" loading="lazy"><div><span>LES INSPIRATIONS</span><h3>Saveurs de saison</h3><p>Des associations équilibrées et pleines de caractère.</p></div></article>
+        <article class="menu-card"><img src="images/dessert.jpg" alt="Dessert gourmand NOIRÉ" loading="lazy"><div><span>LA TOUCHE FINALE</span><h3>Douceur maison</h3><p>Une note subtile pour terminer le voyage.</p></div></article>
+      </div>
+      <p class="menu-note">Carte de démonstration — les plats et descriptions seront adaptés au restaurant réel.</p>
+    </section>
+
+    <section class="quote-section">
+      <div class="quote-mark">“</div>
+      <p>Un repas devient un souvenir<br>quand chaque détail compte.</p>
+      <span>L'ESPRIT NOIRÉ</span>
+    </section>
+
+    <section class="gallery section" id="galerie">
+      <div class="section-kicker">03 — L'EXPÉRIENCE</div>
+      <div class="section-heading">
+        <h2>Un lieu, une <em>atmosphère.</em></h2>
+        <p>Entrez dans l'univers NOIRÉ.</p>
+      </div>
+      <div class="gallery-grid">
+        <img src="images/galerie-1.jpg" alt="Détail de l'expérience NOIRÉ" loading="lazy">
+        <img src="images/galerie-2.jpg" alt="Cuisine et dressage" loading="lazy">
+        <img src="images/galerie-3.jpg" alt="Salle du restaurant" loading="lazy">
+      </div>
+      <div class="video-frame">
+        <video controls playsinline preload="metadata" poster="images/video-poster.jpg">
+          <source src="videos/ambiance.mp4" type="video/mp4">
+          Votre navigateur ne prend pas en charge la lecture vidéo.
+        </video>
+        <p>Vidéo d'ambiance — ajoutez votre fichier <strong>videos/ambiance.mp4</strong>.</p>
+      </div>
+    </section>
+
+    <section class="reservation section" id="reservation">
+      <div class="reservation-copy">
+        <div class="section-kicker">04 — VOTRE TABLE VOUS ATTEND</div>
+        <h2>Faisons place<br>au <em>moment.</em></h2>
+        <p>Pour une réservation ou une demande particulière, contactez notre équipe. Nous vous répondrons dans les meilleurs délais.</p>
+      </div>
+      <form class="booking-form" id="booking-form">
+        <label>Votre nom<input name="name" type="text" placeholder="Nom et prénom" required></label>
+        <div class="form-row">
+          <label>Date souhaitée<input name="date" type="date" required></label>
+          <label>Nombre de personnes<select name="guests" required><option value="2">2 personnes</option><option value="1">1 personne</option><option value="3">3 personnes</option><option value="4">4 personnes</option><option value="5+">5 personnes ou plus</option></select></label>
+        </div>
+        <label>Votre demande<textarea name="message" rows="3" placeholder="Heure souhaitée, occasion spéciale..."></textarea></label>
+        <button class="button button-gold" type="submit">Envoyer la demande</button>
+        <small>La demande sera préparée dans WhatsApp pour confirmation.</small>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#accueil">NOIRÉ<span>.</span></a>
+    <p>Une expérience gastronomique à savourer.</p>
+    <div class="footer-bottom"><span>© <span id="year"></span> NOIRÉ. Tous droits réservés.</span><span>Un projet DIALLO AI STUDIO</span><a href="#accueil">Retour en haut ↑</a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
